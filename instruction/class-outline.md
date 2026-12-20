@@ -98,9 +98,10 @@ operating the F1/F1 Ultra laser.
   - manual focusing and starting a job is done by a touchpad
   
 ---
-# XCS Interface
+# XCS vs XTool Studio
 
-XCS is the Xtool Creative Space software that drives the laser. 
+XCS is the Xtool Creative Space application that drives the laser. 
+It has been supplanted by the updated XTool Studio application. 
 We try to use the most recent version on the Windows machines in the lab.
 
 ---
@@ -109,16 +110,16 @@ We try to use the most recent version on the Windows machines in the lab.
   These are the modes available in both versions of XCS, with callouts specific for each machine.
   
   - Process on flat surface - laser material is a flat object
-  - Use Rotary Attachment or Conveor - we don't currently have one
+  - Use Rotary Attachment or Conveyor - we don't currently have one
   - Curved Material (F1 Ultra) - allows for 10cm variation with tangent angle <= 45 degrees
     - see [Process a Curved Material with XCS on the Computer](https://support.xtool.com/article/1324)
   - Embossment (F1 Ultra) - carve into a thick material layer by layer, creating a 3D effect
     - see [Start Laser Embossing with XCS on the Computer](https://support.xtool.com/article/1325)
   
 ---
-## XCS 2.12.1 or higher
+## Xtool Studio or XCS 2.12.1+
 
-The newer versions of XCS support both the F1 and F1 Ultra lasers
+The newer versions of Xtool software support both the F1 and F1 Ultra lasers
 
   - you need to open a project (either new, existing from computer, or from online) first
     - multiple projects can be open, each resides in a separate tab
@@ -154,7 +155,7 @@ The newer versions of XCS support both the F1 and F1 Ultra lasers
 
   - Xtool material settings page is a good place to start
     - [Material Settings Page](https://www.xtool.com/pages/material-settings) 
-  - XCS 2 supports  online settings, but they're not as succinct. 
+  - The apps both support online settings, they're a reasonable place to start. 
     - select the material settings on the top right, and navigate to more from there
     - or you can directly access the site [EasySet Library](https://easyset.xtool.com)
   - presets can be selected, but should be confirmed for your material
@@ -166,7 +167,7 @@ The newer versions of XCS support both the F1 and F1 Ultra lasers
 
 ## Standard Settings for most jobs:
 
-### XCS 2.*
+### XCS 2.*/XTool Studio 1.10+
 
   - selection does not matter, values are in the top tool bar, left-to-right:
     - `Process on flat surface`
@@ -182,7 +183,7 @@ The newer versions of XCS support both the F1 and F1 Ultra lasers
     - set initial mode (score) and laser (blue light), 
       - F1 power to 50%, speed to 1000 mm/s
       - F1 Ultra power ot 25%, speed to 1000 mm/s
-    - from the toolbar, select Array, then Material Array
+    - from the toolbar, select Useful Tools and Generators, then Material Test Array
     - set power/speed based upon the material you're testing and the laser, 
       - F1: 10-50% @10-50 mm/s; F1 Ultra 10-50% @20-80 mm/s
     - hit OK to place the array on the canvas
@@ -196,8 +197,8 @@ The newer versions of XCS support both the F1 and F1 Ultra lasers
   - click outside the area to un-select the objects
   - draw a selection box around the left hand text (NOT the grid of objects)
   - with the layer control, select the "Move to" button and select one of the unused colors
-    - this will create a new layer named "Layer 2"
-  - repeat this for the top and bottom text and labels, moving them to the same "Layer 2"
+    - this will create a new layer named "Layer NN"
+  - repeat this for the top and bottom text and labels, moving them to the same "Layer NN"
   - select the new layer and rename it "text labels"
 
 ---
